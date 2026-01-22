@@ -1,0 +1,2139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GANN ZONES PRO - Complete User Guide | QuadThreat AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --gold: #FFD700;
+            --cyan: #00F5D4;
+            --pink: #FF006E;
+            --blue: #00B4D8;
+            --dark: #0a0a0f;
+            --darker: #050508;
+            --light: #e0e0e0;
+            --gray: #888;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--dark) 0%, #1a1a2e 100%);
+            color: var(--light);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* HEADER */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, rgba(255,215,0,0.1) 0%, rgba(0,180,216,0.1) 100%);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border: 2px solid rgba(255,215,0,0.3);
+        }
+        
+        .hero h1 {
+            font-size: 3em;
+            color: var(--gold);
+            margin-bottom: 10px;
+            text-shadow: 0 0 30px rgba(255,215,0,0.3);
+        }
+        
+        .hero .subtitle {
+            font-size: 1.5em;
+            color: var(--blue);
+            margin-bottom: 20px;
+        }
+        
+        .hero .version {
+            color: var(--gray);
+            font-size: 0.95em;
+        }
+        
+        .hero .tagline {
+            margin-top: 20px;
+            font-size: 1.2em;
+            color: var(--cyan);
+            font-style: italic;
+        }
+        
+        /* TABLE OF CONTENTS */
+        .toc {
+            background: rgba(0,0,0,0.4);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255,215,0,0.2);
+        }
+        
+        .toc h2 {
+            color: var(--gold);
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+        
+        .toc-section {
+            background: rgba(255,255,255,0.03);
+            border-radius: 10px;
+            padding: 15px;
+        }
+        
+        .toc-section h3 {
+            color: var(--blue);
+            font-size: 1em;
+            margin-bottom: 10px;
+        }
+        
+        .toc-section ul {
+            list-style: none;
+        }
+        
+        .toc-section li {
+            padding: 5px 0;
+        }
+        
+        .toc-section a {
+            color: var(--light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        
+        .toc-section a:hover {
+            color: var(--gold);
+        }
+        
+        /* SECTIONS */
+        .section {
+            background: rgba(255,255,255,0.02);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-left: 4px solid var(--blue);
+        }
+        
+        .section.gold-border {
+            border-left-color: var(--gold);
+            background: rgba(255,215,0,0.03);
+        }
+        
+        .section.pink-border {
+            border-left-color: var(--pink);
+            background: rgba(255,0,110,0.03);
+        }
+        
+        .section.cyan-border {
+            border-left-color: var(--cyan);
+            background: rgba(0,245,212,0.03);
+        }
+        
+        .section h2 {
+            color: var(--gold);
+            font-size: 1.8em;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,215,0,0.2);
+        }
+        
+        .section h3 {
+            color: var(--blue);
+            font-size: 1.3em;
+            margin: 30px 0 15px 0;
+        }
+        
+        .section h4 {
+            color: var(--cyan);
+            font-size: 1.1em;
+            margin: 25px 0 12px 0;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        /* HIGHLIGHT BOXES */
+        .key-concept {
+            background: rgba(255,215,0,0.1);
+            border: 2px solid var(--gold);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .key-concept h4 {
+            color: var(--gold);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        .warning-box {
+            background: rgba(255,0,110,0.1);
+            border: 2px solid var(--pink);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .warning-box h4 {
+            color: var(--pink);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        .tip-box {
+            background: rgba(0,245,212,0.1);
+            border: 2px solid var(--cyan);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .tip-box h4 {
+            color: var(--cyan);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        .info-box {
+            background: rgba(0,180,216,0.1);
+            border: 2px solid var(--blue);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .info-box h4 {
+            color: var(--blue);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        /* QUOTE */
+        .quote {
+            font-style: italic;
+            padding: 25px 30px;
+            background: rgba(255,215,0,0.08);
+            border-left: 4px solid var(--gold);
+            margin: 25px 0;
+            font-size: 1.15em;
+            color: var(--gold);
+        }
+        
+        .quote .author {
+            display: block;
+            margin-top: 10px;
+            font-size: 0.85em;
+            color: var(--gray);
+            font-style: normal;
+        }
+        
+        /* LISTS */
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        ul.check-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        ul.check-list li {
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        ul.check-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--cyan);
+            font-weight: bold;
+        }
+        
+        ul.x-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        ul.x-list li {
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        ul.x-list li:before {
+            content: "✗";
+            position: absolute;
+            left: 0;
+            color: var(--pink);
+            font-weight: bold;
+        }
+        
+        /* TABLES */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        th {
+            background: rgba(255,215,0,0.15);
+            color: var(--gold);
+            font-weight: bold;
+        }
+        
+        tr:hover {
+            background: rgba(255,255,255,0.03);
+        }
+        
+        /* BADGES */
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+        
+        .badge.major {
+            background: rgba(255,215,0,0.3);
+            color: var(--gold);
+        }
+        
+        .badge.secondary {
+            background: rgba(0,180,216,0.3);
+            color: var(--blue);
+        }
+        
+        .badge.minor {
+            background: rgba(136,136,136,0.3);
+            color: #aaa;
+        }
+        
+        .badge.long {
+            background: rgba(0,245,212,0.3);
+            color: var(--cyan);
+        }
+        
+        .badge.short {
+            background: rgba(255,0,110,0.3);
+            color: var(--pink);
+        }
+        
+        .badge.conservative {
+            background: rgba(0,245,212,0.3);
+            color: var(--cyan);
+        }
+        
+        .badge.aggressive {
+            background: rgba(255,0,110,0.3);
+            color: var(--pink);
+        }
+        
+        /* LEVEL CARDS */
+        .level-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .level-card {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid transparent;
+        }
+        
+        .level-card.major {
+            border-color: var(--gold);
+        }
+        
+        .level-card.secondary {
+            border-color: var(--blue);
+        }
+        
+        .level-card.minor {
+            border-color: var(--gray);
+        }
+        
+        .level-card h4 {
+            margin-top: 0;
+        }
+        
+        .level-card .icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .level-card.major .icon {
+            color: var(--gold);
+        }
+        
+        .level-card.secondary .icon {
+            color: var(--blue);
+        }
+        
+        .level-card.minor .icon {
+            color: var(--gray);
+        }
+        
+        /* FLOWCHART */
+        .flowchart {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 25px 0;
+        }
+        
+        .flow-step {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .flow-box {
+            background: rgba(0,180,216,0.2);
+            border: 2px solid var(--blue);
+            border-radius: 10px;
+            padding: 15px 20px;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .flow-box.decision {
+            background: rgba(255,215,0,0.15);
+            border-color: var(--gold);
+        }
+        
+        .flow-box.action {
+            background: rgba(0,245,212,0.15);
+            border-color: var(--cyan);
+        }
+        
+        .flow-box.stop {
+            background: rgba(255,0,110,0.15);
+            border-color: var(--pink);
+        }
+        
+        .flow-arrow {
+            color: var(--gold);
+            font-size: 1.5em;
+            text-align: center;
+            width: 100%;
+        }
+        
+        /* TRADE EXAMPLES */
+        .trade-example {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .trade-example h4 {
+            color: var(--gold);
+            margin-top: 0;
+        }
+        
+        .trade-example .setup {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .trade-example .setup-item {
+            background: rgba(255,255,255,0.05);
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .trade-example .setup-item .label {
+            font-size: 0.85em;
+            color: var(--gray);
+        }
+        
+        .trade-example .setup-item .value {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: var(--gold);
+        }
+        
+        /* CHECKLIST */
+        .checklist {
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .checklist-item:last-child {
+            border-bottom: none;
+        }
+        
+        .checkbox {
+            width: 24px;
+            height: 24px;
+            border: 2px solid var(--blue);
+            border-radius: 5px;
+            margin-right: 15px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        
+        /* CODE */
+        code {
+            background: rgba(0,0,0,0.4);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-family: 'Consolas', monospace;
+            color: var(--cyan);
+        }
+        
+        /* TWO COLUMNS */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+        
+        @media (max-width: 700px) {
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* MANTRA */
+        .mantra {
+            text-align: center;
+            font-size: 1.6em;
+            color: var(--gold);
+            padding: 40px;
+            background: rgba(255,215,0,0.1);
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 2px solid rgba(255,215,0,0.3);
+            line-height: 1.5;
+        }
+        
+        /* HIGHLIGHT */
+        .highlight {
+            color: var(--gold);
+            font-weight: bold;
+        }
+        
+        .cyan {
+            color: var(--cyan);
+        }
+        
+        .pink {
+            color: var(--pink);
+        }
+        
+        /* DIVIDER */
+        .divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 50px 0;
+        }
+        
+        /* FAQ */
+        .faq-item {
+            background: rgba(0,0,0,0.2);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        
+        .faq-item h4 {
+            color: var(--gold);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--gray);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 50px;
+        }
+        
+        .footer .logo {
+            font-size: 1.5em;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+        
+        /* PRINT STYLES */
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            .section {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- HERO -->
+        <div class="hero">
+            <h1>◈ GANN ZONES PRO</h1>
+            <div class="subtitle">Complete User Guide & Trading Manual</div>
+            <div class="version">Version 1.0 | QuadThreat AI | @QuadThreatAI</div>
+            <div class="tagline">"Level-to-Level Precision. Mathematical Edge. Disciplined Execution."</div>
+        </div>
+
+        <!-- TABLE OF CONTENTS -->
+        <div class="toc">
+            <h2>📚 Table of Contents</h2>
+            <div class="toc-grid">
+                <div class="toc-section">
+                    <h3>Part 1: Foundation</h3>
+                    <ul>
+                        <li><a href="#intro">1.1 Introduction to GANN</a></li>
+                        <li><a href="#square144">1.2 The Square of 144</a></li>
+                        <li><a href="#why-works">1.3 Why This Works</a></li>
+                        <li><a href="#indicator-overview">1.4 Indicator Overview</a></li>
+                    </ul>
+                </div>
+                <div class="toc-section">
+                    <h3>Part 2: The Levels</h3>
+                    <ul>
+                        <li><a href="#level-hierarchy">2.1 Level Hierarchy</a></li>
+                        <li><a href="#level-calculation">2.2 How Levels Calculate</a></li>
+                        <li><a href="#level-behavior">2.3 Level Behavior</a></li>
+                        <li><a href="#reading-indicator">2.4 Reading the Indicator</a></li>
+                    </ul>
+                </div>
+                <div class="toc-section">
+                    <h3>Part 3: Trading Method</h3>
+                    <ul>
+                        <li><a href="#two-modes">3.1 Two Trading Modes</a></li>
+                        <li><a href="#entry-criteria">3.2 Entry Criteria</a></li>
+                        <li><a href="#stop-placement">3.3 Stop Placement</a></li>
+                        <li><a href="#targets">3.4 Target Setting</a></li>
+                        <li><a href="#trade-management">3.5 Trade Management</a></li>
+                    </ul>
+                </div>
+                <div class="toc-section">
+                    <h3>Part 4: The Rules</h3>
+                    <ul>
+                        <li><a href="#two-strike">4.1 The Two-Strike Rule</a></li>
+                        <li><a href="#thirty-min">4.2 The 30-Minute Reset</a></li>
+                        <li><a href="#session-timing">4.3 Session Timing</a></li>
+                        <li><a href="#context-filters">4.4 Context Filters</a></li>
+                    </ul>
+                </div>
+                <div class="toc-section">
+                    <h3>Part 5: Advanced</h3>
+                    <ul>
+                        <li><a href="#confluence">5.1 Confluence Trading</a></li>
+                        <li><a href="#multi-day">5.2 Multi-Day Analysis</a></li>
+                        <li><a href="#news-events">5.3 News & Events</a></li>
+                        <li><a href="#prop-firms">5.4 Prop Firm Strategy</a></li>
+                    </ul>
+                </div>
+                <div class="toc-section">
+                    <h3>Part 6: Execution</h3>
+                    <ul>
+                        <li><a href="#trade-examples">6.1 Trade Examples</a></li>
+                        <li><a href="#common-mistakes">6.2 Common Mistakes</a></li>
+                        <li><a href="#psychology">6.3 Trading Psychology</a></li>
+                        <li><a href="#checklists">6.4 Checklists</a></li>
+                        <li><a href="#faq">6.5 FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- PART 1: FOUNDATION -->
+        <div class="section gold-border" id="intro">
+            <h2>Part 1: Foundation</h2>
+            
+            <h3>1.1 Introduction to GANN Trading</h3>
+            
+            <p>W.D. Gann was a legendary trader in the early 20th century who discovered that markets move in predictable mathematical patterns. His methods, refined over decades of trading, remain some of the most powerful tools available to modern traders.</p>
+            
+            <p>At the core of Gann's work is a simple but profound truth: <strong>price moves from level to level, not randomly.</strong> Markets have memory. They respect certain prices because those prices represent mathematical harmonics of prior price action.</p>
+            
+            <div class="quote">
+                "Time is the most important factor in determining market movements and by studying the past records of the averages or individual stocks you will be able to prove for yourself that history does repeat."
+                <span class="author">— W.D. Gann</span>
+            </div>
+            
+            <p>The GANN ZONES PRO indicator brings these century-old principles into a modern, visual format. It automatically calculates and displays the key price levels where the market is most likely to reverse, consolidate, or accelerate.</p>
+            
+            <div class="key-concept">
+                <h4>💡 The Core Principle</h4>
+                <p>Every trading day, the market establishes a range (Prior Day High to Prior Day Low). This range becomes the "octave" - and dividing it into eighths creates precise levels where price reacts. These aren't arbitrary lines - they're mathematical certainties that the market respects again and again.</p>
+            </div>
+        </div>
+
+        <div class="section" id="square144">
+            <h3>1.2 The Square of 144</h3>
+            
+            <p>Gann's Square of 144 is based on the principle that 144 is a powerful number in market geometry. It's 12 squared (12 × 12), and 12 represents completion in many natural and mathematical cycles.</p>
+            
+            <p>For our purposes, we use the <strong>octave division</strong> - dividing a range into 8 equal parts. This creates levels at:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Name</th>
+                        <th>Type</th>
+                        <th>Significance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>8/8</td>
+                        <td>Ultimate Resistance</td>
+                        <td><span class="badge major">MAJOR</span></td>
+                        <td>Prior Day High - strongest resistance</td>
+                    </tr>
+                    <tr>
+                        <td>7/8</td>
+                        <td>Weak, Stall & Reverse</td>
+                        <td><span class="badge minor">Minor</span></td>
+                        <td>Quick reversal zone</td>
+                    </tr>
+                    <tr>
+                        <td>6/8</td>
+                        <td>Pivot, Reverse</td>
+                        <td><span class="badge secondary">Secondary</span></td>
+                        <td>Key reversal level</td>
+                    </tr>
+                    <tr>
+                        <td>5/8</td>
+                        <td>Top of Trading Range</td>
+                        <td><span class="badge minor">Minor</span></td>
+                        <td>Upper bound of typical range</td>
+                    </tr>
+                    <tr>
+                        <td>4/8</td>
+                        <td>Major Support/Resistance</td>
+                        <td><span class="badge major">MAJOR</span></td>
+                        <td>The midpoint - most important level</td>
+                    </tr>
+                    <tr>
+                        <td>3/8</td>
+                        <td>Bottom of Trading Range</td>
+                        <td><span class="badge minor">Minor</span></td>
+                        <td>Lower bound of typical range</td>
+                    </tr>
+                    <tr>
+                        <td>2/8</td>
+                        <td>Pivot, Reverse</td>
+                        <td><span class="badge secondary">Secondary</span></td>
+                        <td>Key reversal level</td>
+                    </tr>
+                    <tr>
+                        <td>1/8</td>
+                        <td>Weak, Stall & Reverse</td>
+                        <td><span class="badge minor">Minor</span></td>
+                        <td>Quick reversal zone</td>
+                    </tr>
+                    <tr>
+                        <td>0/8</td>
+                        <td>Ultimate Support</td>
+                        <td><span class="badge major">MAJOR</span></td>
+                        <td>Prior Day Low - strongest support</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="tip-box">
+                <h4>💎 Pro Tip</h4>
+                <p>The 4/8 level (midpoint) is often called the "gravity line." Price tends to orbit around this level during consolidation. Breaking above or below 4/8 often signals directional conviction for the day.</p>
+            </div>
+        </div>
+
+        <div class="section" id="why-works">
+            <h3>1.3 Why This Works</h3>
+            
+            <p>You might wonder: why would price respect levels based on yesterday's range? There are several reasons:</p>
+            
+            <h4>Institutional Memory</h4>
+            <p>Large institutions set their algorithms to key off prior day's high, low, and midpoint. These levels are programmed into trading systems worldwide, creating self-fulfilling prophecies at these prices.</p>
+            
+            <h4>Options & Derivatives</h4>
+            <p>Market makers hedge their positions around key price levels. Prior day extremes often coincide with options strikes and create natural support/resistance from hedging flows.</p>
+            
+            <h4>Psychological Anchoring</h4>
+            <p>Human traders remember yesterday's range. When price approaches yesterday's high, longs take profits and shorts get interested. This creates real supply and demand at mathematical levels.</p>
+            
+            <h4>Mathematical Harmony</h4>
+            <p>Markets, like all natural systems, exhibit fractal patterns. The same ratios that govern crystals, galaxies, and DNA also govern price movement. The octave division taps into this universal mathematical structure.</p>
+            
+            <div class="key-concept">
+                <h4>💡 The Edge</h4>
+                <p>Your edge isn't that these levels will work 100% of the time. Your edge is that when you're wrong, you know it quickly (the level breaks), and when you're right, you have a clear target (the next level). This creates positive expectancy over time.</p>
+            </div>
+        </div>
+
+        <div class="section" id="indicator-overview">
+            <h3>1.4 Indicator Overview</h3>
+            
+            <p>The GANN ZONES PRO indicator displays these mathematical levels automatically on your chart:</p>
+            
+            <div class="level-grid">
+                <div class="level-card major">
+                    <div class="icon">◈</div>
+                    <h4>Major Levels</h4>
+                    <p>0/8, 4/8, 8/8</p>
+                    <p><small>Gold lines, thick, solid</small></p>
+                    <p><small>Strongest S/R</small></p>
+                </div>
+                <div class="level-card secondary">
+                    <div class="icon">◆</div>
+                    <h4>Secondary Levels</h4>
+                    <p>2/8, 6/8</p>
+                    <p><small>Cyan/Pink lines, dotted</small></p>
+                    <p><small>Key reversals</small></p>
+                </div>
+                <div class="level-card minor">
+                    <div class="icon">•</div>
+                    <h4>Minor Levels</h4>
+                    <p>1/8, 3/8, 5/8, 7/8</p>
+                    <p><small>Thin, optional</small></p>
+                    <p><small>Scalping pivots</small></p>
+                </div>
+            </div>
+            
+            <h4>What Makes This Indicator Different</h4>
+            
+            <ul class="check-list">
+                <li><strong>Historical Accuracy:</strong> Each day's levels are calculated from THAT day's prior day range, not projected backwards from today. This lets you see how price respected the actual levels that existed at the time.</li>
+                <li><strong>Clean Transitions:</strong> Levels terminate at day boundaries. No overlapping spaghetti mess.</li>
+                <li><strong>Extended Grids:</strong> Levels extend above and below the octave (0/8 to 8/8) for trend days that break out of the prior day range.</li>
+                <li><strong>Visual Zones:</strong> Not just lines - actual zones with width, because price doesn't reverse at a single tick.</li>
+                <li><strong>Real-Time Info:</strong> Table shows your position, distances, and octave progress at a glance.</li>
+                <li><strong>Alerts:</strong> Get notified when price touches major or secondary levels.</li>
+            </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- PART 2: THE LEVELS -->
+        <div class="section cyan-border" id="level-hierarchy">
+            <h2>Part 2: Understanding the Levels</h2>
+            
+            <h3>2.1 Level Hierarchy</h3>
+            
+            <p>Not all levels are created equal. Understanding the hierarchy helps you prioritize which levels to trade and with what conviction.</p>
+            
+            <div class="two-col">
+                <div>
+                    <h4>🥇 Major Levels (0/8, 4/8, 8/8)</h4>
+                    <p>These are the "big dogs." Price often makes significant reversals here. They're displayed in <span class="highlight">gold</span> with thick, solid lines.</p>
+                    <ul>
+                        <li><strong>0/8 (PD Low):</strong> Ultimate support. If price breaks below, it often runs fast.</li>
+                        <li><strong>4/8 (Midpoint):</strong> The center of gravity. Magnetically attracts price during consolidation.</li>
+                        <li><strong>8/8 (PD High):</strong> Ultimate resistance. Breakout above signals strength.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>🥈 Secondary Levels (2/8, 6/8)</h4>
+                    <p>Key reversal zones. These are where many of your best trades will come from. Displayed in <span class="cyan">cyan</span> (below price) or <span class="pink">pink</span> (above price).</p>
+                    <ul>
+                        <li><strong>2/8:</strong> First major support below midpoint. Often where dips get bought.</li>
+                        <li><strong>6/8:</strong> First major resistance above midpoint. Often where rallies get sold.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h4>🥉 Minor Levels (1/8, 3/8, 5/8, 7/8)</h4>
+            <p>These are for scalpers and fine-tuning entries. They're off by default but can be enabled. Think of them as "stepping stones" between the main levels.</p>
+            
+            <div class="warning-box">
+                <h4>⚠️ Don't Overthink It</h4>
+                <p>Start with just Major and Secondary levels. Only add Minor levels once you're consistently profitable with the main structure. Too many lines create analysis paralysis.</p>
+            </div>
+        </div>
+
+        <div class="section" id="level-calculation">
+            <h3>2.2 How Levels Are Calculated</h3>
+            
+            <p>Understanding the math helps you trust the levels:</p>
+            
+            <div class="info-box">
+                <h4>📐 The Formula</h4>
+                <p><code>Level Price = PD Low + (Step × Octave Range / 8)</code></p>
+                <p>Where:</p>
+                <ul>
+                    <li><strong>PD Low</strong> = Prior Day's Low</li>
+                    <li><strong>Octave Range</strong> = PD High - PD Low</li>
+                    <li><strong>Step</strong> = 0, 1, 2, 3, 4, 5, 6, 7, or 8</li>
+                </ul>
+            </div>
+            
+            <h4>Example Calculation</h4>
+            <p>Let's say yesterday's range was:</p>
+            <ul>
+                <li>Prior Day High: 25,500</li>
+                <li>Prior Day Low: 25,200</li>
+                <li>Octave Range: 300 points</li>
+                <li>Octave Step: 300 / 8 = 37.5 points</li>
+            </ul>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Calculation</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>8/8</td>
+                        <td>25,200 + (8 × 37.5)</td>
+                        <td>25,500</td>
+                    </tr>
+                    <tr>
+                        <td>6/8</td>
+                        <td>25,200 + (6 × 37.5)</td>
+                        <td>25,425</td>
+                    </tr>
+                    <tr>
+                        <td>4/8</td>
+                        <td>25,200 + (4 × 37.5)</td>
+                        <td>25,350</td>
+                    </tr>
+                    <tr>
+                        <td>2/8</td>
+                        <td>25,200 + (2 × 37.5)</td>
+                        <td>25,275</td>
+                    </tr>
+                    <tr>
+                        <td>0/8</td>
+                        <td>25,200 + (0 × 37.5)</td>
+                        <td>25,200</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h4>Extended Grids</h4>
+            <p>When price breaks out of the prior day range, the indicator automatically shows extended grids. For example, if price rallies above 8/8:</p>
+            <ul>
+                <li>+1 Grid 0/8 = 25,500 (same as base 8/8)</li>
+                <li>+1 Grid 4/8 = 25,650</li>
+                <li>+1 Grid 8/8 = 25,800</li>
+            </ul>
+            <p>This gives you targets even on strong trend days.</p>
+        </div>
+
+        <div class="section" id="level-behavior">
+            <h3>2.3 Level Behavior</h3>
+            
+            <p>Levels do one of two things: <strong>hold</strong> or <strong>break</strong>. Learning to read which is about to happen is the art of trading.</p>
+            
+            <div class="two-col">
+                <div class="info-box">
+                    <h4>🛡️ Level HOLDS (Reversal)</h4>
+                    <ul>
+                        <li>Price approaches level with slowing momentum</li>
+                        <li>Candle wicks through, body rejects</li>
+                        <li>Volume spikes at level</li>
+                        <li>First touch of the session</li>
+                        <li>Counter-trend move into level</li>
+                    </ul>
+                    <p><strong>Trade:</strong> Fade the level (short at resistance, long at support)</p>
+                </div>
+                <div class="warning-box">
+                    <h4>💥 Level BREAKS (Continuation)</h4>
+                    <ul>
+                        <li>Price approaching with strong momentum</li>
+                        <li>Full candle bodies closing through</li>
+                        <li>Multiple tests weakening the level</li>
+                        <li>Trend day characteristics</li>
+                        <li>News/catalyst driving flow</li>
+                    </ul>
+                    <p><strong>Trade:</strong> Go with the break, target next level</p>
+                </div>
+            </div>
+            
+            <h4>The Touch Count</h4>
+            <p>One of the most important concepts: <strong>levels get weaker with each touch.</strong></p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Touch #</th>
+                        <th>Behavior</th>
+                        <th>Trading Approach</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1st Touch</td>
+                        <td>Strongest reaction likely</td>
+                        <td>Trade the bounce aggressively</td>
+                    </tr>
+                    <tr>
+                        <td>2nd Touch</td>
+                        <td>May hold but weaker</td>
+                        <td>Trade with caution, tighter stop</td>
+                    </tr>
+                    <tr>
+                        <td>3rd+ Touch</td>
+                        <td>Likely to break</td>
+                        <td>Look for breakout trade instead</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="tip-box">
+                <h4>💎 Level Freshness</h4>
+                <p>A "fresh" level is one that hasn't been tested yet in the current session. Fresh levels produce the cleanest reactions. Stale levels (tested multiple times) are more likely to break.</p>
+            </div>
+        </div>
+
+        <div class="section" id="reading-indicator">
+            <h3>2.4 Reading the Indicator</h3>
+            
+            <h4>The Info Panel</h4>
+            <p>The table in the corner gives you instant situational awareness:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Field</th>
+                        <th>Meaning</th>
+                        <th>How to Use</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>IN [Level] / BETWEEN</td>
+                        <td>Whether price is currently inside a zone or between zones</td>
+                        <td>When IN a zone, look for breakout or rejection</td>
+                    </tr>
+                    <tr>
+                        <td>Progress Bar</td>
+                        <td>Visual position within the octave (0% = 0/8, 100% = 8/8)</td>
+                        <td>Quickly see where you are in the range</td>
+                    </tr>
+                    <tr>
+                        <td>↑ [Level] [Pts]</td>
+                        <td>Next level above and distance in points</td>
+                        <td>Your resistance target / short entry zone</td>
+                    </tr>
+                    <tr>
+                        <td>↓ [Level] [Pts]</td>
+                        <td>Next level below and distance in points</td>
+                        <td>Your support target / long entry zone</td>
+                    </tr>
+                    <tr>
+                        <td>PD HIGH</td>
+                        <td>Prior Day High (8/8 of base octave)</td>
+                        <td>Reference for strength/weakness</td>
+                    </tr>
+                    <tr>
+                        <td>PD LOW</td>
+                        <td>Prior Day Low (0/8 of base octave)</td>
+                        <td>Reference for strength/weakness</td>
+                    </tr>
+                    <tr>
+                        <td>STEP</td>
+                        <td>Size of each octave step in points</td>
+                        <td>Tells you the "rhythm" of the day</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h4>Color Coding</h4>
+            <ul>
+                <li><span class="highlight">Gold</span> = Major levels (0/8, 4/8, 8/8)</li>
+                <li><span class="cyan">Cyan</span> = Demand zones (levels below current price)</li>
+                <li><span class="pink">Pink</span> = Supply zones (levels above current price)</li>
+                <li><span style="color: #FFEB3B;">Yellow</span> = Active zone (price currently inside)</li>
+            </ul>
+            
+            <h4>Background Highlighting</h4>
+            <p>When enabled, you'll see a subtle background glow when price enters a zone. This gives you instant visual confirmation that you're at a decision point.</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- PART 3: TRADING METHOD -->
+        <div class="section pink-border" id="two-modes">
+            <h2>Part 3: The Trading Method</h2>
+            
+            <h3>3.1 Two Trading Modes</h3>
+            
+            <p>There are two ways to trade GANN levels. Your choice depends on your risk tolerance, account size, and market context.</p>
+            
+            <div class="two-col">
+                <div class="info-box">
+                    <h4>🎯 CONSERVATIVE MODE</h4>
+                    <p><strong>Wait for Candle Close Confirmation</strong></p>
+                    <ul>
+                        <li>Price reaches GANN level</li>
+                        <li>Wait for 5-min candle to CLOSE</li>
+                        <li>Candle shows rejection (wick through, body respects)</li>
+                        <li>Enter on next candle open</li>
+                    </ul>
+                    <p><strong>Best for:</strong></p>
+                    <ul>
+                        <li>Full-size positions</li>
+                        <li>Funded accounts / prop firms</li>
+                        <li>When you need higher win rate</li>
+                        <li>Uncertain market conditions</li>
+                    </ul>
+                </div>
+                <div class="warning-box">
+                    <h4>⚡ AGGRESSIVE MODE</h4>
+                    <p><strong>Enter on Level Touch</strong></p>
+                    <ul>
+                        <li>Price approaches GANN level</li>
+                        <li>Enter as soon as price touches the zone</li>
+                        <li>No waiting for confirmation</li>
+                        <li>Tighter stops required</li>
+                    </ul>
+                    <p><strong>Best for:</strong></p>
+                    <ul>
+                        <li><strong>MICROS ONLY</strong> - reduced position size</li>
+                        <li>Strong directional context</li>
+                        <li>Fresh levels (1st touch)</li>
+                        <li>When you have high conviction</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="warning-box">
+                <h4>🚨 CRITICAL RULE</h4>
+                <p><strong>Aggressive Mode = Micros Only.</strong> The price of entering without confirmation is reduced position size. This is non-negotiable. Aggressive entries with full size is how accounts blow up.</p>
+            </div>
+        </div>
+
+        <div class="section" id="entry-criteria">
+            <h3>3.2 Entry Criteria</h3>
+            
+            <h4>Conservative Entry Checklist</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Price has reached a GANN level (preferably Major or Secondary)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>5-minute candle has CLOSED</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Candle shows rejection: wick penetrates level, body closes on my side</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>This is attempt #1 or #2 at this level (not #3+)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>No major news in next 15 minutes</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Within prime trading hours</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>I have defined my stop and target BEFORE entering</span>
+                </div>
+            </div>
+            
+            <h4>Aggressive Entry Checklist</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Strong directional bias exists (trend, momentum, context)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Level is FRESH (1st touch of the session)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Price approaching with slowing momentum (exhaustion)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span><strong>I am using MICROS only</strong></span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>This is attempt #1 or #2 at this level</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Stop is set 8-12 points beyond the level</span>
+                </div>
+            </div>
+            
+            <h4>What Makes a Good Rejection Candle?</h4>
+            <div class="two-col">
+                <div>
+                    <p><strong>Bullish Rejection (at support):</strong></p>
+                    <ul>
+                        <li>Long lower wick (tail) through the level</li>
+                        <li>Small body, closes in upper half of candle</li>
+                        <li>Body closes ABOVE the level</li>
+                        <li>Bonus: Higher volume than prior candles</li>
+                    </ul>
+                </div>
+                <div>
+                    <p><strong>Bearish Rejection (at resistance):</strong></p>
+                    <ul>
+                        <li>Long upper wick through the level</li>
+                        <li>Small body, closes in lower half of candle</li>
+                        <li>Body closes BELOW the level</li>
+                        <li>Bonus: Higher volume than prior candles</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="stop-placement">
+            <h3>3.3 Stop Placement</h3>
+            
+            <p>Your stop goes on the <strong>other side of the zone</strong>. This is critical - your stop needs room to breathe but can't be so wide it destroys your risk/reward.</p>
+            
+            <div class="key-concept">
+                <h4>💡 Stop Logic</h4>
+                <p><strong>Long Trade:</strong> Stop = Level Price - Zone Width - Buffer (2-4 pts)</p>
+                <p><strong>Short Trade:</strong> Stop = Level Price + Zone Width + Buffer (2-4 pts)</p>
+            </div>
+            
+            <h4>Example</h4>
+            <p>You're going long at the 2/8 level (25,275) with a zone width of 10 points:</p>
+            <ul>
+                <li>Zone bottom = 25,275 - 5 = 25,270</li>
+                <li>Stop = 25,270 - 4 (buffer) = 25,266</li>
+                <li>Risk from entry ≈ 9-14 points depending on exact entry</li>
+            </ul>
+            
+            <div class="warning-box">
+                <h4>⚠️ Never Move Your Stop</h4>
+                <p>Once placed, your stop is sacred. Moving it to avoid a loss is the fastest way to blow up an account. If the level fails, it fails. Take the loss and move on. The next setup is always coming.</p>
+            </div>
+            
+            <h4>Stop Distance by Level Type</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level Type</th>
+                        <th>Default Zone Width</th>
+                        <th>Typical Stop Distance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="badge major">Major</span></td>
+                        <td>14 points</td>
+                        <td>12-18 points</td>
+                    </tr>
+                    <tr>
+                        <td><span class="badge secondary">Secondary</span></td>
+                        <td>10 points</td>
+                        <td>10-14 points</td>
+                    </tr>
+                    <tr>
+                        <td><span class="badge minor">Minor</span></td>
+                        <td>6 points</td>
+                        <td>8-10 points</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section" id="targets">
+            <h3>3.4 Target Setting</h3>
+            
+            <p>The beauty of GANN trading: <strong>your target is always the next level.</strong> No guessing, no hoping - mathematical precision.</p>
+            
+            <div class="key-concept">
+                <h4>💡 Level-to-Level Targeting</h4>
+                <p>Long at 2/8 → Target 4/8<br>
+                Short at 6/8 → Target 4/8<br>
+                Long at 0/8 → Target 2/8 (or 4/8 if momentum is strong)</p>
+            </div>
+            
+            <h4>Scaling Out Strategy</h4>
+            <p>For larger positions, consider scaling out at levels:</p>
+            <ol>
+                <li><strong>Take 50% at first level</strong> (secure profits)</li>
+                <li><strong>Move stop to breakeven</strong></li>
+                <li><strong>Let remainder run to second level</strong></li>
+            </ol>
+            
+            <h4>Risk/Reward Calculation</h4>
+            <p>With a typical setup:</p>
+            <ul>
+                <li>Entry at 2/8 (25,275)</li>
+                <li>Stop at 25,265 (10 point risk)</li>
+                <li>Target at 4/8 (25,350) - 75 point reward</li>
+                <li><strong>R:R = 7.5:1</strong></li>
+            </ul>
+            
+            <p>Even if you only win 30% of trades, with this R:R you're profitable. That's the math working for you.</p>
+            
+            <div class="tip-box">
+                <h4>💎 Partial Targets</h4>
+                <p>If price stalls before reaching the next full level (like at a minor level), it's okay to take profits early. A bird in the hand. Don't let a winner turn into a loser trying to squeeze out every point.</p>
+            </div>
+        </div>
+
+        <div class="section" id="trade-management">
+            <h3>3.5 Trade Management</h3>
+            
+            <h4>Once You're In a Trade</h4>
+            <ol>
+                <li><strong>Hands Off the Stop:</strong> Your stop is set. Leave it alone.</li>
+                <li><strong>Watch for Continuation:</strong> Is price moving toward your target? Let it work.</li>
+                <li><strong>Breakeven Option:</strong> Once price moves 1R in your favor, you CAN move stop to breakeven. This is optional but reduces stress.</li>
+                <li><strong>Scale Out at Levels:</strong> Consider taking partials at intermediate levels.</li>
+                <li><strong>Don't Add to Winners:</strong> Unless you have a predefined scaling-in strategy, don't pyramid into positions.</li>
+            </ol>
+            
+            <h4>When to Exit Early</h4>
+            <ul>
+                <li>Price stalls significantly at a minor level</li>
+                <li>Unexpected news hits</li>
+                <li>You've reached your daily profit target</li>
+                <li>Market character changes (chop begins)</li>
+            </ul>
+            
+            <h4>When NOT to Exit Early</h4>
+            <ul class="x-list">
+                <li>Because you're scared of giving back profits</li>
+                <li>Because the trade is taking "too long"</li>
+                <li>Because of a small pullback within the trend</li>
+                <li>Because someone on Twitter said the market is about to crash</li>
+            </ul>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- PART 4: THE RULES -->
+        <div class="section gold-border" id="two-strike">
+            <h2>Part 4: The Rules</h2>
+            
+            <h3>4.1 The Two-Strike Rule</h3>
+            
+            <div class="mantra">
+                "Two strikes and the level is DEAD."
+            </div>
+            
+            <p>This is the most important behavioral rule in this system. It exists to protect you from your own worst enemy: yourself.</p>
+            
+            <div class="warning-box">
+                <h4>🚨 THE RULE</h4>
+                <p>You may take a <strong>maximum of 2 trade attempts</strong> at any single GANN level per session.</p>
+                <p>After 2 attempts, that level is <strong>DEAD</strong> - you cannot trade it again that day, regardless of how "perfect" the setup looks.</p>
+            </div>
+            
+            <h4>Why This Rule Exists</h4>
+            <ul>
+                <li><strong>Levels Weaken:</strong> After 2 touches, a level is more likely to break than hold. You'd be trading against probability.</li>
+                <li><strong>Revenge Prevention:</strong> The urge to "prove you were right" after 2 losses is overwhelming. This rule removes the temptation.</li>
+                <li><strong>Capital Preservation:</strong> The 3rd, 4th, 5th attempt at a level is where accounts get destroyed.</li>
+            </ul>
+            
+            <h4>How to Track</h4>
+            <p>Keep a simple tally for each level as you trade:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Attempt 1</th>
+                        <th>Attempt 2</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>8/8</td>
+                        <td>W ✓</td>
+                        <td>-</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <td>6/8</td>
+                        <td>L ✗</td>
+                        <td>L ✗</td>
+                        <td style="color: var(--pink);"><strong>DEAD</strong></td>
+                    </tr>
+                    <tr>
+                        <td>4/8</td>
+                        <td>W ✓</td>
+                        <td>L ✗</td>
+                        <td style="color: var(--pink);"><strong>DEAD</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="tip-box">
+                <h4>💎 Exception: Different Directions</h4>
+                <p>If you took 2 SHORT attempts at 6/8 and both failed, the level is dead for shorting. But if price later comes back DOWN to 6/8, you could take a LONG there - that's a different trade thesis.</p>
+            </div>
+        </div>
+
+        <div class="section" id="thirty-min">
+            <h3>4.2 The 30-Minute Reset</h3>
+            
+            <p>After being stopped out twice at the same level, something happens psychologically. Frustration builds. You start seeing setups that aren't there. You want to "get it back."</p>
+            
+            <p>This is the revenge trading zone. It's where money goes to die.</p>
+            
+            <div class="warning-box">
+                <h4>🚨 THE RULE</h4>
+                <p>After <strong>2 consecutive losses at the same level</strong>, you must take a <strong>mandatory 30-minute break</strong>.</p>
+                <p>During this time:</p>
+                <ul>
+                    <li>Step away from screens completely</li>
+                    <li>No chart watching</li>
+                    <li>No "just checking price"</li>
+                    <li>Do something else entirely</li>
+                </ul>
+            </div>
+            
+            <h4>What to Do During the Pause</h4>
+            <ul>
+                <li>Go for a walk</li>
+                <li>Get a coffee or snack</li>
+                <li>Exercise for 15 minutes</li>
+                <li>Call a friend</li>
+                <li>Review your trading plan (NOT the charts)</li>
+                <li>Write in a journal what just happened</li>
+            </ul>
+            
+            <h4>Returning from the Pause</h4>
+            <p>Before taking another trade, ask yourself:</p>
+            <ol>
+                <li>Am I emotionally neutral?</li>
+                <li>Is my next trade about the setup or about revenge?</li>
+                <li>Can I accept being stopped out again?</li>
+            </ol>
+            <p>If you can't answer yes to all three, extend the pause.</p>
+            
+            <div class="quote">
+                "The 30-minute pause isn't punishment - it's protection. Your future self will thank you."
+            </div>
+        </div>
+
+        <div class="section" id="session-timing">
+            <h3>4.3 Session Timing</h3>
+            
+            <p>Not all hours are created equal. The market has rhythm, and trading with that rhythm dramatically improves results.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time (ET)</th>
+                        <th>Session</th>
+                        <th>Character</th>
+                        <th>Recommendation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>3:00 - 6:00</td>
+                        <td>London</td>
+                        <td>Can trend or range. Often sets the day's direction.</td>
+                        <td><span class="badge" style="background: rgba(255,215,0,0.3); color: var(--gold);">IF GREEN</span> Only trade if already profitable</td>
+                    </tr>
+                    <tr>
+                        <td>6:00 - 9:30</td>
+                        <td>Pre-Market</td>
+                        <td>Excellent setups. Cleaner moves. Lower volume but more technical.</td>
+                        <td><span class="badge" style="background: rgba(0,245,212,0.3); color: var(--cyan);">PRIME ⭐</span></td>
+                    </tr>
+                    <tr>
+                        <td>9:30 - 10:00</td>
+                        <td>NY Open</td>
+                        <td>Chaos. Algos fighting. Fakeouts common.</td>
+                        <td><span class="badge" style="background: rgba(255,0,110,0.3); color: var(--pink);">AVOID</span></td>
+                    </tr>
+                    <tr>
+                        <td>10:00 - 11:30</td>
+                        <td>Post-Open</td>
+                        <td>Direction established. Cleanest setups of the day often here.</td>
+                        <td><span class="badge" style="background: rgba(0,245,212,0.3); color: var(--cyan);">PRIME</span></td>
+                    </tr>
+                    <tr>
+                        <td>11:30 - 14:00</td>
+                        <td>Lunch</td>
+                        <td>Low volume chop. Levels less respected.</td>
+                        <td><span class="badge" style="background: rgba(255,0,110,0.3); color: var(--pink);">AVOID</span></td>
+                    </tr>
+                    <tr>
+                        <td>14:00 - 16:00</td>
+                        <td>Afternoon</td>
+                        <td>Second wind. Can trend hard into close.</td>
+                        <td><span class="badge" style="background: rgba(0,245,212,0.3); color: var(--cyan);">PRIME</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="key-concept">
+                <h4>💡 Prime Windows</h4>
+                <p>Focus 80% of your trading on these windows:</p>
+                <ul>
+                    <li><strong>6:00 - 9:30 ET</strong> (Pre-Market)</li>
+                    <li><strong>10:00 - 11:30 ET</strong> (Post-Open)</li>
+                    <li><strong>14:00 - 16:00 ET</strong> (Afternoon)</li>
+                </ul>
+            </div>
+            
+            <div class="warning-box">
+                <h4>⚠️ News Events</h4>
+                <p><strong>AVOID all major economic releases.</strong></p>
+                <ul>
+                    <li>Be flat 5 minutes before scheduled news</li>
+                    <li>Wait for dust to settle after (5-15 minutes)</li>
+                    <li>Key events: FOMC, CPI, NFP, PCE, Unemployment</li>
+                </ul>
+                <p>Levels don't matter when news hits. It's pure flow. Stay out.</p>
+            </div>
+        </div>
+
+        <div class="section" id="context-filters">
+            <h3>4.4 Context Filters</h3>
+            
+            <p>GANN levels alone aren't enough. You need <strong>context</strong> to filter which level trades to take and which to skip.</p>
+            
+            <h4>Trend Context</h4>
+            <p>Ask: Is the overall trend with or against my trade?</p>
+            <ul>
+                <li><strong>With trend:</strong> Higher probability, can be more aggressive</li>
+                <li><strong>Counter-trend:</strong> Lower probability, must have perfect setup</li>
+            </ul>
+            
+            <h4>Level Freshness</h4>
+            <p>How many times has this level been tested?</p>
+            <ul>
+                <li><strong>Fresh (0-1 tests):</strong> Best setups, highest probability</li>
+                <li><strong>Stale (2+ tests):</strong> Weaker, may break</li>
+            </ul>
+            
+            <h4>Price Position</h4>
+            <p>Where is price relative to the day's range?</p>
+            <ul>
+                <li><strong>Above 4/8:</strong> Bullish bias, favor longs at support</li>
+                <li><strong>Below 4/8:</strong> Bearish bias, favor shorts at resistance</li>
+                <li><strong>At 4/8:</strong> Neutral, wait for break</li>
+            </ul>
+            
+            <h4>Momentum</h4>
+            <p>How is price approaching the level?</p>
+            <ul>
+                <li><strong>Slowing (exhaustion):</strong> Reversal likely, take the fade</li>
+                <li><strong>Accelerating:</strong> Breakout likely, don't fade</li>
+            </ul>
+            
+            <h4>The A+ Setup</h4>
+            <p>Maximum confluence = highest probability:</p>
+            <ul class="check-list">
+                <li>Major or Secondary level</li>
+                <li>Fresh (1st touch)</li>
+                <li>With overall trend</li>
+                <li>Momentum slowing into level</li>
+                <li>Prime session time</li>
+                <li>No news nearby</li>
+            </ul>
+            <p>When all boxes are checked, trade with full conviction.</p>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- PART 5: ADVANCED -->
+        <div class="section" id="confluence">
+            <h2>Part 5: Advanced Concepts</h2>
+            
+            <h3>5.1 Confluence Trading</h3>
+            
+            <p>The most powerful setups occur when multiple factors align at the same price. This is called <strong>confluence</strong>.</p>
+            
+            <h4>What Can Align with GANN Levels?</h4>
+            <ul>
+                <li><strong>Opening Range levels</strong> (ORB high/low)</li>
+                <li><strong>Round numbers</strong> (25,000, 25,500, etc.)</li>
+                <li><strong>VWAP</strong></li>
+                <li><strong>Prior week/month high/low</strong></li>
+                <li><strong>Fibonacci retracements</strong></li>
+                <li><strong>Volume profile POC/VAH/VAL</strong></li>
+                <li><strong>Moving averages</strong> (20, 50, 200 EMA)</li>
+            </ul>
+            
+            <div class="key-concept">
+                <h4>💡 Confluence Power</h4>
+                <p>When a GANN level aligns with another significant level (like a round number or VWAP), the probability of reaction increases significantly. These are the setups to hunt for.</p>
+            </div>
+            
+            <h4>Example Confluence Setup</h4>
+            <div class="trade-example">
+                <h4>Triple Confluence Long</h4>
+                <p>Price approaches 25,200:</p>
+                <ul>
+                    <li>GANN 2/8 level at 25,200</li>
+                    <li>Round number at 25,200</li>
+                    <li>VWAP sitting at 25,205</li>
+                </ul>
+                <p><strong>Result:</strong> Three reasons for buyers to step in. High probability reversal zone.</p>
+            </div>
+        </div>
+
+        <div class="section" id="multi-day">
+            <h3>5.2 Multi-Day Analysis</h3>
+            
+            <p>One advantage of the indicator showing historical levels is seeing how price respects GANN structure over multiple days.</p>
+            
+            <h4>What to Look For</h4>
+            <ul>
+                <li><strong>Level Carryover:</strong> Sometimes a level from yesterday's grid aligns closely with today's. These "recurring" levels are particularly strong.</li>
+                <li><strong>Gap Behavior:</strong> When market gaps up/down, watch how it reacts to the extended grid levels.</li>
+                <li><strong>Trend Days:</strong> On strong trend days, watch for brief pauses at each level before continuation.</li>
+                <li><strong>Rotation Days:</strong> On range days, watch for clean reversals at Major levels with targets to the opposing Major level.</li>
+            </ul>
+            
+            <h4>Reading the Day Type</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day Type</th>
+                        <th>Characteristics</th>
+                        <th>How to Trade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Trend Day</strong></td>
+                        <td>Breaks multiple levels, brief pauses only</td>
+                        <td>Trade breakouts and pullbacks to broken levels</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Range Day</strong></td>
+                        <td>Bounces between Major levels (4/8 to 8/8, etc.)</td>
+                        <td>Fade the extremes, target the middle</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Compression Day</strong></td>
+                        <td>Tight range, often between Minor levels</td>
+                        <td>Avoid or trade the eventual breakout</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section" id="news-events">
+            <h3>5.3 News & Events</h3>
+            
+            <p>Major economic releases temporarily suspend normal market structure. Levels don't matter when news hits - it's pure order flow.</p>
+            
+            <h4>Pre-News Protocol</h4>
+            <ol>
+                <li><strong>5 minutes before:</strong> Be completely flat. No open positions.</li>
+                <li><strong>During news:</strong> Watch, don't trade. Let price discover direction.</li>
+                <li><strong>5-15 minutes after:</strong> Wait for dust to settle. New levels may need time to develop.</li>
+            </ol>
+            
+            <h4>Key Events to Avoid</h4>
+            <ul>
+                <li>FOMC Announcements (and Powell speeches)</li>
+                <li>CPI (Consumer Price Index)</li>
+                <li>NFP (Non-Farm Payrolls)</li>
+                <li>PCE (Personal Consumption Expenditures)</li>
+                <li>GDP releases</li>
+                <li>Unemployment Claims (if market is sensitive)</li>
+            </ul>
+            
+            <div class="tip-box">
+                <h4>💎 Post-News Opportunity</h4>
+                <p>After news-driven volatility, GANN levels often reassert themselves. The levels can provide excellent entries once the knee-jerk reaction is complete and price settles into a range.</p>
+            </div>
+        </div>
+
+        <div class="section" id="prop-firms">
+            <h3>5.4 Prop Firm Strategy</h3>
+            
+            <p>Trading funded accounts requires specific adjustments to your approach. The goals are different: you need consistency and drawdown control, not just profit.</p>
+            
+            <h4>Evaluation Phase Tips</h4>
+            <ul>
+                <li><strong>Conservative mode only</strong> - wait for candle close confirmation</li>
+                <li><strong>Skip marginal setups</strong> - only trade A+ setups</li>
+                <li><strong>Smaller position size</strong> - don't use max allowed</li>
+                <li><strong>Stop after daily target</strong> - don't give back profits</li>
+                <li><strong>Strict time windows</strong> - only trade prime hours</li>
+            </ul>
+            
+            <h4>Funded Account Tips</h4>
+            <ul>
+                <li><strong>Daily loss limit before theirs</strong> - set your own limit below their trailing drawdown</li>
+                <li><strong>Same system, same rules</strong> - don't change what got you there</li>
+                <li><strong>Scale slowly</strong> - don't jump to max size immediately</li>
+                <li><strong>Consistency over home runs</strong> - base hits win</li>
+            </ul>
+            
+            <div class="key-concept">
+                <h4>💡 The Prop Firm Mindset</h4>
+                <p>You're not trying to get rich quick. You're trying to demonstrate consistent edge. The money comes AFTER you prove you can follow rules. GANN levels + discipline = prop firm success.</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- PART 6: EXECUTION -->
+        <div class="section cyan-border" id="trade-examples">
+            <h2>Part 6: Execution Excellence</h2>
+            
+            <h3>6.1 Trade Examples</h3>
+            
+            <div class="trade-example">
+                <h4>📈 Example 1: Conservative Long at 2/8</h4>
+                <div class="setup">
+                    <div class="setup-item">
+                        <div class="label">Time</div>
+                        <div class="value">10:15 ET</div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Level</div>
+                        <div class="value">2/8</div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Mode</div>
+                        <div class="value"><span class="badge conservative">Conservative</span></div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Direction</div>
+                        <div class="value"><span class="badge long">LONG</span></div>
+                    </div>
+                </div>
+                <p><strong>Context:</strong> Price dropped from 6/8 after gap up open. Now approaching 2/8 for first time. Momentum slowing. Post-open session.</p>
+                <p><strong>Entry:</strong> Waited for 5-min candle to close. Long wick through 2/8, body closed above. Entered on next candle open at 25,278.</p>
+                <p><strong>Stop:</strong> 25,264 (below zone)</p>
+                <p><strong>Target:</strong> 4/8 at 25,350</p>
+                <p><strong>Result:</strong> Price bounced cleanly to 4/8. Took full profit at target. +72 points.</p>
+            </div>
+            
+            <div class="trade-example">
+                <h4>📉 Example 2: Aggressive Short at 6/8</h4>
+                <div class="setup">
+                    <div class="setup-item">
+                        <div class="label">Time</div>
+                        <div class="value">7:45 ET</div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Level</div>
+                        <div class="value">6/8</div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Mode</div>
+                        <div class="value"><span class="badge aggressive">Aggressive</span></div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Direction</div>
+                        <div class="value"><span class="badge short">SHORT</span></div>
+                    </div>
+                </div>
+                <p><strong>Context:</strong> Pre-market rally into 6/8. First touch. Overnight high just above. Strong confluence zone. Using MICROS.</p>
+                <p><strong>Entry:</strong> Shorted on first touch of 6/8 zone at 25,425. Aggressive entry - no candle close confirmation.</p>
+                <p><strong>Stop:</strong> 25,438 (tight, 13 points)</p>
+                <p><strong>Target:</strong> 4/8 at 25,350</p>
+                <p><strong>Result:</strong> Immediate reversal. Ran to 4/8 within 30 minutes. +75 points on micros.</p>
+            </div>
+            
+            <div class="trade-example">
+                <h4>❌ Example 3: Stopped Out - Lesson</h4>
+                <div class="setup">
+                    <div class="setup-item">
+                        <div class="label">Time</div>
+                        <div class="value">10:45 ET</div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Level</div>
+                        <div class="value">0/8</div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Mode</div>
+                        <div class="value"><span class="badge aggressive">Aggressive</span></div>
+                    </div>
+                    <div class="setup-item">
+                        <div class="label">Direction</div>
+                        <div class="value"><span class="badge long">LONG</span></div>
+                    </div>
+                </div>
+                <p><strong>Context:</strong> Third touch of 0/8 level. Previous two bounces were weak. Momentum still strong downward.</p>
+                <p><strong>Entry:</strong> Went long on touch at 25,200. Micros.</p>
+                <p><strong>Stop:</strong> 25,188</p>
+                <p><strong>Result:</strong> Level broke. Stopped out. -12 points.</p>
+                <p><strong>Lesson:</strong> Third touch of a level = high break probability. Should have either skipped or looked for breakout short instead. The level was "stale" - weakened by prior tests.</p>
+            </div>
+        </div>
+
+        <div class="section" id="common-mistakes">
+            <h3>6.2 Common Mistakes</h3>
+            
+            <div class="two-col">
+                <div>
+                    <h4 class="pink">❌ DON'T</h4>
+                    <ul class="x-list">
+                        <li>Take more than 2 trades at the same level</li>
+                        <li>Use full size on aggressive entries</li>
+                        <li>Move your stop to avoid a loss</li>
+                        <li>Trade the NY Open (9:30-10:00)</li>
+                        <li>Hold through major news</li>
+                        <li>Trade stale levels (3+ touches)</li>
+                        <li>Skip the 30-minute pause after consecutive losses</li>
+                        <li>Trade when frustrated or tilted</li>
+                        <li>Chase price between levels</li>
+                        <li>Trade minor levels with full size</li>
+                        <li>Add to losing positions</li>
+                        <li>Trade lunch hour chop</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="cyan">✓ DO</h4>
+                    <ul class="check-list">
+                        <li>Wait for candle close on conservative entries</li>
+                        <li>Use micros for aggressive entries</li>
+                        <li>Set stops and leave them alone</li>
+                        <li>Focus on prime trading windows</li>
+                        <li>Be flat before news</li>
+                        <li>Prefer fresh levels (1st touch)</li>
+                        <li>Take the 30-minute pause - it's protection</li>
+                        <li>Trade only when emotionally neutral</li>
+                        <li>Enter AT levels, not between</li>
+                        <li>Size down for lower probability setups</li>
+                        <li>Accept losses as part of the game</li>
+                        <li>Review every trade at end of day</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="psychology">
+            <h3>6.3 Trading Psychology</h3>
+            
+            <p>The system is simple. The execution is hard. Your psychology will determine your success.</p>
+            
+            <h4>The Truth About Trading</h4>
+            <ul>
+                <li>You will have losing trades. Many of them.</li>
+                <li>You will have losing days, even losing weeks.</li>
+                <li>The best traders win 50-60% of the time.</li>
+                <li>Your edge plays out over hundreds of trades, not single trades.</li>
+                <li>The market owes you nothing. Every trade starts at zero.</li>
+            </ul>
+            
+            <h4>Emotional Pitfalls</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Emotion</th>
+                        <th>Trigger</th>
+                        <th>How It Hurts You</th>
+                        <th>Solution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Revenge</strong></td>
+                        <td>Consecutive losses</td>
+                        <td>Overtrading, oversizing, ignoring rules</td>
+                        <td>30-minute pause. Accept the loss.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fear</strong></td>
+                        <td>Recent loss or string of losses</td>
+                        <td>Hesitating on good setups, cutting winners early</td>
+                        <td>Trust the system. Size down if needed.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Greed</strong></td>
+                        <td>Winning streak</td>
+                        <td>Oversizing, holding too long, ignoring stops</td>
+                        <td>Stick to rules. Take profits at levels.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>FOMO</strong></td>
+                        <td>Missed a big move</td>
+                        <td>Chasing, entering late, poor risk/reward</td>
+                        <td>There's always another setup. Patience.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Boredom</strong></td>
+                        <td>No setups, waiting</td>
+                        <td>Taking marginal setups, overtrading</td>
+                        <td>No setup is a setup (to do nothing).</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div class="quote">
+                "The goal of a successful trader is to make the best trades. Money is secondary."
+                <span class="author">— Alexander Elder</span>
+            </div>
+            
+            <h4>The Process Mindset</h4>
+            <p>Detach from individual trade outcomes. Focus on:</p>
+            <ol>
+                <li>Did I follow my rules?</li>
+                <li>Was this a valid setup according to my plan?</li>
+                <li>Did I execute properly?</li>
+            </ol>
+            <p>If yes to all three, the trade was a success regardless of outcome. The money follows good process over time.</p>
+        </div>
+
+        <div class="section" id="checklists">
+            <h3>6.4 Checklists</h3>
+            
+            <h4>Pre-Session Checklist</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Identified today's GANN levels (check PD H/L, calculate grids)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Noted any confluence with other levels (ORB, VWAP, round numbers)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Checked economic calendar for news events</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Determined overnight direction and context</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Set daily loss limit</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Emotionally ready to trade (not tired, stressed, distracted)</span>
+                </div>
+            </div>
+            
+            <h4>Pre-Trade Checklist</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Is price at a GANN level (not between)?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Is this attempt #1 or #2 at this level?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Is this a prime trading window?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>No major news in next 15 minutes?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Do I have clear stop and target?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Am I emotionally neutral?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>If aggressive entry, am I using micros?</span>
+                </div>
+            </div>
+            
+            <h4>Post-Trade Checklist</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Log the trade (time, level, direction, mode, result, P&L)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Update level attempt tracker</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>If loss: Is this level now dead? (2 attempts)</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>If 2 consecutive losses at same level: Take 30-min pause</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Screenshot the setup for review</span>
+                </div>
+            </div>
+            
+            <h4>End of Day Checklist</h4>
+            <div class="checklist">
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Did I honor the 2-strike rule?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Did I use micros for aggressive entries?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Did I take required pauses?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Did I avoid news and NY open?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Did I stick to prime windows?</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Updated trading journal</span>
+                </div>
+                <div class="checklist-item">
+                    <div class="checkbox"></div>
+                    <span>Identified one thing to improve tomorrow</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="faq">
+            <h3>6.5 Frequently Asked Questions</h3>
+            
+            <div class="faq-item">
+                <h4>Q: What timeframe should I use?</h4>
+                <p>The indicator works on any timeframe, but for NQ futures trading, <strong>5-minute</strong> is recommended for entries. You can use 15-minute or 1-hour for context, but execute on 5-minute for precision.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: Why do the levels change each day?</h4>
+                <p>The levels are based on Prior Day's High and Low. Each day has a new PD range, so the levels recalculate at midnight. This keeps them relevant to current market structure.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: What if price gaps above/below all my levels?</h4>
+                <p>The indicator automatically extends the grid. If price gaps up, you'll see extended levels above the 8/8. If price gaps down, you'll see extended levels below 0/8. The math continues infinitely.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: Should I trade Minor levels?</h4>
+                <p>Start with Major and Secondary only. Minor levels are for scalping and fine-tuning, and add visual clutter. Add them only after you're consistently profitable with the main structure.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: What's the difference between Conservative and Aggressive mode?</h4>
+                <p><strong>Conservative:</strong> Wait for candle close, enter on confirmation, use full size.<br>
+                <strong>Aggressive:</strong> Enter on level touch, no confirmation, MICROS ONLY.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: What if I'm stopped out and price immediately reverses?</h4>
+                <p>That's trading. It happens. Your stop was placed correctly based on the system. Don't let a single outcome change your approach. If you want to re-enter, it counts as your next attempt at that level.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: Can I use this on other instruments?</h4>
+                <p>Yes, GANN levels work on any instrument with a daily range: ES, CL, GC, currency pairs, stocks. The math is universal. Adjust zone widths based on the instrument's typical volatility.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: What if a level from yesterday and today are very close?</h4>
+                <p>This is confluence! When today's level aligns closely with yesterday's (or weekly/monthly levels), it's a stronger zone. Pay extra attention to these overlapping areas.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: How do I know if a level will hold or break?</h4>
+                <p>You don't with certainty. But you improve odds by checking: Touch count (fresh is better), Momentum (slowing = hold, accelerating = break), Context (with trend = more likely to continue). Your stop protects you when you're wrong.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h4>Q: What's the best win rate to expect?</h4>
+                <p>With proper filtering, 50-60% is realistic. But win rate isn't everything - your risk/reward matters more. A 40% win rate with 3:1 R:R is profitable. Focus on taking good setups, not on winning every trade.</p>
+            </div>
+        </div>
+
+        <!-- FINAL SECTION -->
+        <div class="mantra">
+            "The levels are the edge.<br>
+            The rules are the protection.<br>
+            The discipline is the execution.<br>
+            Trust the system. Trade the plan. Let the math work."
+        </div>
+        
+        <div class="quote">
+            "In trading, it's not about being right. It's about being right when you're right, and being small when you're wrong. GANN levels tell you where to be - your job is to listen."
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="logo">◈ QUADTHREAT AI</div>
+            <p>YouTube: @QuadThreatAI</p>
+            <p style="margin-top: 20px;">GANN ZONES PRO User Guide v1.0</p>
+            <p>January 2026</p>
+            <p style="margin-top: 30px; font-size: 0.85em;">
+                <em>Trading futures involves substantial risk of loss and is not suitable for all investors. Past performance is not indicative of future results. This guide is for educational purposes only and does not constitute financial advice.</em>
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>
